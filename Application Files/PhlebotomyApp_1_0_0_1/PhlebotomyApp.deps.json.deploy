@@ -13,6 +13,8 @@
           "QuestPDF": "2024.10.3",
           "ZXing.Net": "0.16.9",
           "ZXing.Net.Bindings.Windows.Compatibility": "0.16.12",
+          "DPCtlUruNet": "1.0.0.1",
+          "DPUruNet": "1.0.0.1",
           "Microsoft.Web.WebView2.Core": "1.0.2739.15",
           "Microsoft.Web.WebView2.WinForms": "1.0.2739.15",
           "Microsoft.Web.WebView2.Wpf": "1.0.2739.15",
@@ -1007,6 +1009,22 @@
           }
         }
       },
+      "DPCtlUruNet/1.0.0.1": {
+        "runtime": {
+          "DPCtlUruNet.dll": {
+            "assemblyVersion": "1.0.0.1",
+            "fileVersion": "3.2.0.89"
+          }
+        }
+      },
+      "DPUruNet/1.0.0.1": {
+        "runtime": {
+          "DPUruNet.dll": {
+            "assemblyVersion": "1.0.0.1",
+            "fileVersion": "3.2.0.89"
+          }
+        }
+      },
       "Microsoft.Web.WebView2.Core/1.0.2739.15": {
         "runtime": {
           "Microsoft.Web.WebView2.Core.dll": {
@@ -1076,6 +1094,16 @@
       "sha512": "sha512-bmwWQ4mOQEJOD0IkxSNZScU+kjMT1YliZPLIQtuh1LbxolKqJLcvyIY/9xv/2g3tNO3mZlcCIUOx756Xu3kE6w==",
       "path": "zxing.net.bindings.windows.compatibility/0.16.12",
       "hashPath": "zxing.net.bindings.windows.compatibility.0.16.12.nupkg.sha512"
+    },
+    "DPCtlUruNet/1.0.0.1": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DPUruNet/1.0.0.1": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
     },
     "Microsoft.Web.WebView2.Core/1.0.2739.15": {
       "type": "reference",
